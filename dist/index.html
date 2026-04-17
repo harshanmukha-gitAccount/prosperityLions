@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixi Slot 3x3</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0d1020;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      #bg-layer {
+        position: fixed;
+        inset: -20px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        filter: blur(14px);
+        transform: scale(1.08);
+        z-index: 0;
+        pointer-events: none;
+      }
+      #app {
+        width: 100vw;
+        height: 100vh;
+        position: relative;
+        z-index: 1;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      canvas {
+        display: block;
+        touch-action: none;
+      }
+      body.landscape-mode #app {
+        background: #0d1020;
+      }
+      body.desktop-mode #app {
+        box-shadow: 0 12px 60px rgba(0, 0, 0, 0.35);
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-C2HPMos_.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/Geometry-fRTLFBmR.js">
+    <link rel="modulepreload" crossorigin href="/assets/GCManagedHash-CPUs2y5j.js">
+    <link rel="modulepreload" crossorigin href="/assets/getTextureBatchBindGroup-ClrOrAzG.js">
+    <link rel="modulepreload" crossorigin href="/assets/ImageSource-BBO62yiO.js">
+    <link rel="modulepreload" crossorigin href="/assets/GraphicsContext-DpeF4-2v.js">
+    <link rel="modulepreload" crossorigin href="/assets/Cache-JPniTIyH.js">
+    <link rel="modulepreload" crossorigin href="/assets/Filter-BdyAz1cu.js">
+    <link rel="modulepreload" crossorigin href="/assets/RenderTargetSystem-F7XXJVvx.js">
+    <link rel="modulepreload" crossorigin href="/assets/BufferResource-C6eUDec_.js">
+    <link rel="modulepreload" crossorigin href="/assets/CanvasPool-C_beI2IZ.js">
+  </head>
+  <body>
+    <div id="bg-layer"></div>
+    <div id="app"></div>
+  </body>
+</html>

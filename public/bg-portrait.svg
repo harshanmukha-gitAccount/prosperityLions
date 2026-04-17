@@ -1,0 +1,24 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="0" x2="1080" y2="1920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121E43" />
+      <stop offset="1" stop-color="#1E5A6D" />
+    </linearGradient>
+    <radialGradient id="p2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 320) rotate(24) scale(580 380)">
+      <stop stop-color="#497DFF" stop-opacity="0.58" />
+      <stop offset="1" stop-color="#497DFF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="p3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 1580) rotate(-18) scale(720 420)">
+      <stop stop-color="#4DDA9B" stop-opacity="0.42" />
+      <stop offset="1" stop-color="#4DDA9B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#p1)" />
+  <rect width="1080" height="1920" fill="url(#p2)" />
+  <rect width="1080" height="1920" fill="url(#p3)" />
+  <g opacity="0.15" stroke="white" stroke-width="2">
+    <circle cx="250" cy="220" r="78" />
+    <circle cx="840" cy="1740" r="110" />
+    <circle cx="530" cy="980" r="220" />
+  </g>
+</svg>
